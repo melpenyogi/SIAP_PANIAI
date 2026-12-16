@@ -1,0 +1,6 @@
+{
+  "name": "ASN-PRESENSI PANIAI",
+  "description": "Sistem Informasi Presensi Pegawai/ASN, Payroll, Pelaporan Kinerja, dan Backup Data Terintegrasi Pemerintah Kabupaten Paniai, Provinsi Papua Tengah.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
